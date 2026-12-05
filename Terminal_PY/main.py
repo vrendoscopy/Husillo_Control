@@ -4,7 +4,7 @@ import time
 # --------------------------------
 # CONFIGURACIÓN
 # --------------------------------
-PORT = "COM6"      # Cambia según tu ESP32
+PORT = "COM4"      # Ya adaptado a la laptop DELL Windows
 BAUDRATE = 115200
 
 # --------------------------------
